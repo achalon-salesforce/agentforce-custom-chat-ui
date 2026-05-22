@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StaticResource xmlns="http://soap.sforce.com/2006/04/metadata">
+    <cacheControl>Public</cacheControl>
+    <contentType>application/zip</contentType>
+    <description>SmartTeach Support drawer UI bundle (HTML/CSS/JS). Embedded in Experience Cloud sites via HTML block + Head Markup.</description>
+</StaticResource>

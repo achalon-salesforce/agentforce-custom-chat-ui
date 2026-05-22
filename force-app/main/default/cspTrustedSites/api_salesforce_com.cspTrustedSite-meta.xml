@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CspTrustedSite xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Agent API host (only required if the drawer ever calls Agent API directly; the Apex proxy doesn't need this).</description>
+    <endpointUrl>https://api.salesforce.com</endpointUrl>
+    <isActive>true</isActive>
+    <context>All</context>
+</CspTrustedSite>

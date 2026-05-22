@@ -1,0 +1,10 @@
+**/.DS_Store
+**/.eslintrc.json
+**/jsconfig.json
+**/.prettierrc
+**/.prettierignore
+
+# Source — only the built static resource ships
+src/
+preview/
+node_modules/
