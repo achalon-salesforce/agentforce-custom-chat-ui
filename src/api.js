@@ -19,9 +19,11 @@ const BASE_URL = '/services/apexrest/smartteach/v1';
 const DIRECT_CONFIG = {
   proxyBase: '/sts-api',
   // Replace with the 18-char BotDefinition.Id of your agent in Setup -> Agentforce.
-  agentId: 'PASTE_AGENT_ID_HERE',
+  agentId: '0XxgL000001lTM9SAM',
   // Replace with your org's My Domain URL (e.g. https://acme.my.salesforce.com).
-  myDomain: 'https://YOUR-MY-DOMAIN.my.salesforce.com'
+  myDomain: 'https://storm-334b540c0b29db.my.salesforce.com',
+  // Experience Cloud site base URL for article links.
+  siteUrl: 'https://storm-334b540c0b29db.my.site.com'
 };
 
 const headers = () => ({
@@ -113,17 +115,36 @@ async function directCall(path, options = {}) {
   return text ? JSON.parse(text) : {};
 }
 
-function directMapResponse(payload) {
+async function resolveDirectCitations(rawRefs) {
+  const citations = [];
+  let n = 1;
+  for (const ref of rawRefs) {
+    const rawUrl = ref.value || '';
+    // Extract ka0... record ID from the Lightning URL
+    const idMatch = rawUrl.match(/\/(ka0\w{12,15})$/);
+    if (idMatch) {
+      const kavId = idMatch[1];
+      try {
+        const res = await fetch(`${DIRECT_CONFIG.proxyBase}/kav/${kavId}`);
+        if (res.ok) {
+          const kav = await res.json();
+          citations.push({ n: n++, title: kav.Title || 'Knowledge Article', url: `${DIRECT_CONFIG.siteUrl}/s/article/${kav.UrlName}` });
+          continue;
+        }
+      } catch (_) {}
+    }
+    citations.push({ n: n++, title: 'Knowledge Article', url: rawUrl });
+  }
+  return citations;
+}
+
+
+async function directMapResponse(payload) {
   const messages = payload.messages || [];
   const first = messages.find(m => m.message) || {};
   const reply = first.message || '';
-  const citations = [];
-  let n = 1;
-  for (const m of messages) {
-    for (const ref of (m.citedReferences || [])) {
-      citations.push({ n: n++, title: ref.value || 'Source', url: ref.value || '#' });
-    }
-  }
+  const allRefs = messages.flatMap(m => m.citedReferences || []);
+  const citations = await resolveDirectCitations(allRefs);
   return {
     id: first.id || uuid(),
     reply,
@@ -134,7 +155,14 @@ function directMapResponse(payload) {
 
 let _directSeqByConversation = new Map();
 
+function buildVariables(currentPage) {
+  if (!currentPage) return undefined;
+  return [{ name: 'currentPage', type: 'Text', value: currentPage }];
+}
+
 async function directStartSession() {
+  const currentPage = window.location.pathname;
+  console.log('[STS] directStartSession — currentPage:', currentPage);
   const data = await directCall(
     `agents/${DIRECT_CONFIG.agentId}/sessions`,
     {
@@ -142,7 +170,8 @@ async function directStartSession() {
         externalSessionKey: uuid(),
         instanceConfig: { endpoint: DIRECT_CONFIG.myDomain },
         streamingCapabilities: { chunkTypes: ['Text'] },
-        bypassUser: true
+        bypassUser: true,
+        variables: buildVariables(currentPage)
       }
     }
   );
@@ -153,9 +182,11 @@ async function directStartSession() {
 async function directSendMessage(sessionId, message) {
   const seq = (_directSeqByConversation.get(sessionId) || 0) + 1;
   _directSeqByConversation.set(sessionId, seq);
+  const currentPage = window.location.pathname;
+  console.log('[STS] directSendMessage — currentPage:', currentPage, '| session:', sessionId);
   const data = await directCall(
     `sessions/${sessionId}/messages`,
-    { body: { message: { sequenceId: seq, type: 'Text', text: message } } }
+    { body: { message: { sequenceId: seq, type: 'Text', text: message }, variables: buildVariables(currentPage) } }
   );
   return directMapResponse(data);
 }
@@ -187,13 +218,18 @@ async function http(path, body) {
 export async function startSession() {
   if (MODE === 'mock') return { sessionId: uuid() };
   if (MODE === 'direct') return directStartSession();
-  return http('/sessions');
+  const currentPage = window.location.pathname;
+  console.log('[STS] startSession — currentPage:', currentPage);
+  return http('/sessions', { currentPage });
 }
 
 export async function sendMessage(sessionId, message, context = {}) {
   if (MODE === 'mock') return mockSend(message);
   if (MODE === 'direct') return directSendMessage(sessionId, message);
-  return http(`/sessions/${sessionId}/messages`, { message, ...context });
+  const currentPage = window.location.pathname;
+  console.log('[STS] sendMessage — currentPage:', currentPage, '| session:', sessionId);
+  const result = await http(`/sessions/${sessionId}/messages`, { message, currentPage, ...context });
+  return result;
 }
 
 export async function sendFeedback(sessionId, payload) {
@@ -223,7 +259,8 @@ export async function endSession(sessionId) {
 }
 
 export const SUGGESTED_PROMPTS = [
-  'How do I add children to a class?',
-  'Where do I find my roster?',
-  'How do I run a checkpoint?'
+  'How do I reset my SmartTeach password?',
+  'How do I finalize checkpoint ratings?',
+  'How do I transfer a child to another account?',
+  'How do I get my CDA hours on Quorum?'
 ];

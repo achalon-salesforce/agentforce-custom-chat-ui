@@ -218,16 +218,23 @@
   margin-top: 4px;
 }
 .sts-citation {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   background: var(--ts-coral);
   color: var(--ts-white);
   font-size: 11px;
   font-weight: 600;
-  padding: 2px 8px;
+  padding: 3px 9px;
   border-radius: 10px;
   text-decoration: none;
   cursor: pointer;
   border: none;
   transition: opacity 150ms;
+  max-width: 220px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .sts-citation:hover { opacity: 0.85; }
 .sts-citation:focus-visible { outline: 2px solid var(--ts-navy); outline-offset: 1px; }
@@ -459,3 +466,73 @@
   /* slight nudge so the wordmark sits visually centered with the "Powered by" text */
   margin-bottom: 1px;
 }
+
+/* ---------- Drag-to-resize handle ---------- */
+.sts-drawer__resize {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 100%;
+  cursor: col-resize;
+  z-index: 1;
+  background: transparent;
+  transition: background 150ms;
+}
+.sts-drawer__resize:hover,
+.sts-drawer__resize:active {
+  background: var(--ts-blue);
+}
+.sts-drawer { position: fixed; }
+
+/* ---------- Header icon buttons ---------- */
+.sts-drawer__icon-btn {
+  background: transparent;
+  border: none;
+  color: var(--ts-white);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  transition: background 150ms;
+}
+.sts-drawer__icon-btn:hover { background: rgba(255,255,255,0.12); }
+.sts-drawer__icon-btn svg { width: 20px; height: 20px; fill: currentColor; }
+
+/* ---------- Typewriter caret ---------- */
+.sts-caret {
+  display: inline-block;
+  margin-left: 2px;
+  color: var(--ts-blue);
+  animation: sts-blink 1s steps(2, end) infinite;
+  font-weight: 400;
+  line-height: 1;
+}
+@keyframes sts-blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* ---------- Click animations ---------- */
+@keyframes sts-msg-in {
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.sts-message {
+  animation: sts-msg-in 250ms ease-out;
+}
+
+@keyframes sts-press {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+.sts-chip:active,
+.sts-send:active:not(:disabled) {
+  animation: sts-press 200ms ease-out;
+}
+
+/* Subtle scale on chip hover */
+.sts-chip { transition: transform 150ms ease, background 150ms, border-color 150ms; }
+.sts-chip:hover { transform: translateY(-1px); }

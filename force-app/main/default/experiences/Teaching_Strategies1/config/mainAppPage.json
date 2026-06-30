@@ -1,0 +1,11 @@
+{
+  "cmsSettings" : { },
+  "currentThemeId" : "656544a7-03be-4f34-ac9e-9ed9be430544",
+  "headMarkup" : "<link href=\"https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\">\n<script src=\"https://demo-studio-cdn.s3.us-west-2.amazonaws.com/fontawesome/fontawesome-free-6.6.0-web/js/all.min.js\"></script>\n<link rel=\"stylesheet\" href=\"/sfsites/c/resource/SmartTeachSupportUI/styles.css\">\n<script src=\"/sfsites/c/resource/SmartTeachSupportUI/smartteach-support.bundle.js\" defer></script>",
+  "id" : "560e3935-9142-4d83-be27-379e03270d08",
+  "isLockerServiceEnabled" : true,
+  "isRelaxedCSPLevel" : true,
+  "label" : "main",
+  "templateName" : "Starter Template",
+  "type" : "appPage"
+}

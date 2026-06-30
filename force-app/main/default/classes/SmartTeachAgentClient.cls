@@ -12,7 +12,7 @@
 public with sharing class SmartTeachAgentClient {
 
     @TestVisible
-    private static String AGENT_DEVELOPER_NAME = 'Agentforce_Service_Agent';
+    private static String AGENT_DEVELOPER_NAME = 'Teaching_Strategies_Agent';
 
     @TestVisible
     private static String resolvedAgentId;
@@ -57,6 +57,10 @@ public with sharing class SmartTeachAgentClient {
     }
 
     public static StartSessionResponse startSession(String externalSessionKey) {
+        return startSession(externalSessionKey, null);
+    }
+
+    public static StartSessionResponse startSession(String externalSessionKey, Map<String, String> variables) {
         Map<String, Object> body = new Map<String, Object>{
             'externalSessionKey' => externalSessionKey,
             'instanceConfig' => new Map<String, Object>{
@@ -65,6 +69,17 @@ public with sharing class SmartTeachAgentClient {
             'streamingCapabilities' => new Map<String, Object>{ 'chunkTypes' => new List<String>{ 'Text' } },
             'bypassUser' => true
         };
+        if (variables != null && !variables.isEmpty()) {
+            List<Map<String, Object>> varList = new List<Map<String, Object>>();
+            for (String name : variables.keySet()) {
+                varList.add(new Map<String, Object>{
+                    'name' => name,
+                    'type' => 'Text',
+                    'value' => variables.get(name)
+                });
+            }
+            body.put('variables', varList);
+        }
         HttpResponse res = call(
             'POST',
             '/einstein/ai-agent/' + API_VERSION + '/agents/' + getAgentId() + '/sessions',
@@ -78,6 +93,10 @@ public with sharing class SmartTeachAgentClient {
     }
 
     public static SendMessageResponse sendMessage(String sessionId, String text, Integer sequenceId) {
+        return sendMessage(sessionId, text, sequenceId, null);
+    }
+
+    public static SendMessageResponse sendMessage(String sessionId, String text, Integer sequenceId, Map<String, String> variables) {
         Map<String, Object> body = new Map<String, Object>{
             'message' => new Map<String, Object>{
                 'sequenceId' => sequenceId,
@@ -85,6 +104,17 @@ public with sharing class SmartTeachAgentClient {
                 'text' => text
             }
         };
+        if (variables != null && !variables.isEmpty()) {
+            List<Map<String, Object>> varList = new List<Map<String, Object>>();
+            for (String name : variables.keySet()) {
+                varList.add(new Map<String, Object>{
+                    'name' => name,
+                    'type' => 'Text',
+                    'value' => variables.get(name)
+                });
+            }
+            body.put('variables', varList);
+        }
         HttpResponse res = call(
             'POST',
             '/einstein/ai-agent/' + API_VERSION + '/sessions/' + sessionId + '/messages',

@@ -1,0 +1,187 @@
+{
+  "appPageId" : "560e3935-9142-4d83-be27-379e03270d08",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "f9ff8d58-df3d-4ff5-bd6c-285cf1d86fdf",
+  "label" : "Home",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0.03)",
+        "backgroundOverlay" : "rgba(0,0,0,0)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "e3c766e6-5f19-41ee-b333-a541332f3175",
+          "columns" : [ {
+            "UUID" : "d64f62cf-726a-4147-b68a-6c0e1b05c9d3",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 32
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "e3c766e6-5f19-41ee-b333-a541332f3175",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div class=\"slds-grid slds-grid_align-center slds-wrap slds-gutters\" style=\"padding: 1rem 2rem; max-width: 900px; margin: 0 auto;\"><div class=\"slds-col slds-text-align_center slds-p-around_small\"><i class=\"fa-solid fa-shield-halved\" style=\"color: var(--ts-blue); margin-right: 6px;\"></i><span class=\"slds-text-color_weak\" style=\"font-size: 0.85rem;\">FERPA Aligned</span></div><div class=\"slds-col slds-text-align_center slds-p-around_small\"><i class=\"fa-solid fa-circle-check\" style=\"color: var(--ts-green); margin-right: 6px;\"></i><span class=\"slds-text-color_weak\" style=\"font-size: 0.85rem;\">SOC 2 Type II</span></div><div class=\"slds-col slds-text-align_center slds-p-around_small\"><i class=\"fa-solid fa-graduation-cap\" style=\"color: var(--ts-orange); margin-right: 6px;\"></i><span class=\"slds-text-color_weak\" style=\"font-size: 0.85rem;\">45+ Years Trusted</span></div><div class=\"slds-col slds-text-align_center slds-p-around_small\"><i class=\"fa-solid fa-globe\" style=\"color: var(--ts-purple); margin-right: 6px;\"></i><span class=\"slds-text-color_weak\" style=\"font-size: 0.85rem;\">3M+ Children Served</span></div></div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "3c6741d5-e30c-4f0b-ac80-b7f6b6ddf69d",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "d64f62cf-726a-4147-b68a-6c0e1b05c9d3",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "98b512d0-969f-425a-af84-9075617bb1dd",
+          "columns" : [ {
+            "UUID" : "5dfd132e-8993-43b5-b66c-8c06dcd951bc",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 32
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "98b512d0-969f-425a-af84-9075617bb1dd",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div id=\"popular-topics\" style=\"max-width: 1200px; margin: 0 auto; padding: 2rem 1rem;\"><div class=\"slds-text-align_center slds-m-bottom_large\"><p class=\"slds-text-title_caps\" style=\"color: var(--ts-blue); letter-spacing: 0.1em; font-size: 0.85rem;\"><i class=\"fa-solid fa-compass\" style=\"margin-right: 6px;\"></i> Popular Topics</p><h2 class=\"slds-text-heading_large slds-m-bottom_small\">Find an answer fast</h2><p class=\"slds-text-color_weak\" style=\"max-width: 600px; margin: 0 auto;\">Click a topic and the assistant will pick up the question for you.</p></div><div class=\"slds-grid slds-wrap slds-gutters\"><div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-4 slds-p-around_medium\"><div data-sts-ask=\"How do I add children to a class?\" class=\"slds-card slds-p-around_large\" style=\"cursor: pointer; min-height: 220px; display: flex; flex-direction: column; gap: 12px;\"><div style=\"width: 48px; height: 48px; border-radius: 12px; background: rgba(31,138,201,0.12); display: flex; align-items: center; justify-content: center;\"><i class=\"fa-solid fa-user-plus fa-lg\" style=\"color: var(--ts-blue);\"></i></div><h3 class=\"slds-text-heading_small\">Add children to a class</h3><p class=\"slds-text-color_weak\" style=\"flex: 1;\">Step-by-step setup for your roster, plus what to do when an admin hasn't enrolled them yet.</p><span style=\"font-size: 0.85rem; font-weight: 700; color: var(--ts-black);\">Ask the assistant <i class=\"fa-solid fa-arrow-right\" style=\"font-size: 0.7rem; margin-left: 4px;\"></i></span></div></div><div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-4 slds-p-around_medium\"><div data-sts-ask=\"Where do I find my class roster?\" class=\"slds-card slds-p-around_large\" style=\"cursor: pointer; min-height: 220px; display: flex; flex-direction: column; gap: 12px;\"><div style=\"width: 48px; height: 48px; border-radius: 12px; background: rgba(242,106,45,0.12); display: flex; align-items: center; justify-content: center;\"><i class=\"fa-solid fa-users fa-lg\" style=\"color: var(--ts-orange);\"></i></div><h3 class=\"slds-text-heading_small\">Find your roster</h3><p class=\"slds-text-color_weak\" style=\"flex: 1;\">Locate your class list and learn what to do if a child is missing or duplicated.</p><span style=\"font-size: 0.85rem; font-weight: 700; color: var(--ts-black);\">Ask the assistant <i class=\"fa-solid fa-arrow-right\" style=\"font-size: 0.7rem; margin-left: 4px;\"></i></span></div></div><div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-4 slds-p-around_medium\"><div data-sts-ask=\"How do I run a checkpoint?\" class=\"slds-card slds-p-around_large\" style=\"cursor: pointer; min-height: 220px; display: flex; flex-direction: column; gap: 12px;\"><div style=\"width: 48px; height: 48px; border-radius: 12px; background: rgba(46,184,126,0.14); display: flex; align-items: center; justify-content: center;\"><i class=\"fa-solid fa-clipboard-check fa-lg\" style=\"color: var(--ts-green);\"></i></div><h3 class=\"slds-text-heading_small\">Run a checkpoint</h3><p class=\"slds-text-color_weak\" style=\"flex: 1;\">Walk through the GOLD checkpoint flow, from objective ratings to finalizing for reporting.</p><span style=\"font-size: 0.85rem; font-weight: 700; color: var(--ts-black);\">Ask the assistant <i class=\"fa-solid fa-arrow-right\" style=\"font-size: 0.7rem; margin-left: 4px;\"></i></span></div></div><div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-4 slds-p-around_medium\"><div data-sts-ask=\"I need to talk to a person.\" class=\"slds-card slds-p-around_large\" style=\"cursor: pointer; min-height: 220px; display: flex; flex-direction: column; gap: 12px;\"><div style=\"width: 48px; height: 48px; border-radius: 12px; background: rgba(124,92,196,0.14); display: flex; align-items: center; justify-content: center;\"><i class=\"fa-solid fa-headset fa-lg\" style=\"color: var(--ts-purple);\"></i></div><h3 class=\"slds-text-heading_small\">Talk to support</h3><p class=\"slds-text-color_weak\" style=\"flex: 1;\">Need a human? Open a ticket without leaving the chat — your conversation comes along.</p><span style=\"font-size: 0.85rem; font-weight: 700; color: var(--ts-black);\">Ask the assistant <i class=\"fa-solid fa-arrow-right\" style=\"font-size: 0.7rem; margin-left: 4px;\"></i></span></div></div></div></div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "a4596b10-f9ea-49a1-835d-86b1408950dc",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "5dfd132e-8993-43b5-b66c-8c06dcd951bc",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0.03)",
+        "backgroundOverlay" : "rgba(0,0,0,0)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "ee1f6a5a-12ca-4e6c-a4ba-cfa6c26b4d10",
+          "columns" : [ {
+            "UUID" : "797dfca6-e840-49a3-a728-9a7e9ea86763",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 32
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "ee1f6a5a-12ca-4e6c-a4ba-cfa6c26b4d10",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div style=\"max-width: 1100px; margin: 0 auto; padding: 2rem 1rem;\"><div class=\"slds-text-align_center slds-m-bottom_large\"><p class=\"slds-text-title_caps\" style=\"color: var(--ts-blue); letter-spacing: 0.1em; font-size: 0.85rem;\"><i class=\"fa-solid fa-route\" style=\"margin-right: 6px;\"></i> How It Works</p><h2 class=\"slds-text-heading_large slds-m-bottom_small\">Three steps to a confident answer</h2><p class=\"slds-text-color_weak\">From your question to a documented, sourced reply.</p></div><div class=\"slds-grid slds-wrap slds-gutters slds-grid_align-center\"><div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-3 slds-text-align_center slds-p-around_medium\"><div style=\"width: 70px; height: 70px; border-radius: 50%; background: var(--ts-black); color: #FFFFFF; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 1.5rem;\"><i class=\"fa-solid fa-magnifying-glass\"></i></div><h4 class=\"slds-m-bottom_x-small\" style=\"font-weight: 700;\">1. Ask</h4><p class=\"slds-text-color_weak\" style=\"font-size: 0.9rem;\">Type a question or click a popular topic to pre-fill the assistant.</p></div><div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-3 slds-text-align_center slds-p-around_medium\"><div style=\"width: 70px; height: 70px; border-radius: 50%; background: var(--ts-black); color: #FFFFFF; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 1.5rem;\"><i class=\"fa-solid fa-book-open\"></i></div><h4 class=\"slds-m-bottom_x-small\" style=\"font-weight: 700;\">2. Read</h4><p class=\"slds-text-color_weak\" style=\"font-size: 0.9rem;\">Get a clear answer grounded in our official help docs and video library.</p></div><div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-3 slds-text-align_center slds-p-around_medium\"><div style=\"width: 70px; height: 70px; border-radius: 50%; background: var(--ts-black); color: #FFFFFF; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 1.5rem;\"><i class=\"fa-solid fa-link\"></i></div><h4 class=\"slds-m-bottom_x-small\" style=\"font-weight: 700;\">3. Verify</h4><p class=\"slds-text-color_weak\" style=\"font-size: 0.9rem;\">Every reply links to its sources so you can double-check or learn more.</p></div></div></div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "77c03756-8528-4c2c-9252-17e4fa5bdb48",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "797dfca6-e840-49a3-a728-9a7e9ea86763",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "c13bcfb7-ddbb-4717-a1f2-86231e2611c2",
+          "columns" : [ {
+            "UUID" : "26dced5d-9771-407c-b7f1-4766650f854f",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 32
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "c13bcfb7-ddbb-4717-a1f2-86231e2611c2",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div style=\"max-width: 1100px; margin: 0 auto; padding: 2rem 1rem;\"><div class=\"slds-text-align_center slds-m-bottom_large\"><p class=\"slds-text-title_caps\" style=\"color: var(--ts-blue); letter-spacing: 0.1em; font-size: 0.85rem;\"><i class=\"fa-solid fa-life-ring\" style=\"margin-right: 6px;\"></i> More Resources</p><h2 class=\"slds-text-heading_large slds-m-bottom_small\">Other ways to get support</h2></div><div class=\"slds-grid slds-wrap slds-gutters\"><div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-3 slds-p-around_medium\"><a href=\"/s/help\" style=\"text-decoration: none; color: inherit; display: block; height: 100%;\"><div class=\"slds-card slds-p-around_large\" style=\"height: 100%; display: flex; flex-direction: column; gap: 12px; min-height: 200px;\"><i class=\"fa-solid fa-book-open fa-2x\" style=\"color: var(--ts-black);\"></i><h3 class=\"slds-text-heading_small\">Help Center</h3><p class=\"slds-text-color_weak\" style=\"flex: 1;\">Search articles and walkthroughs across the entire Teaching Strategies platform.</p><span style=\"font-size: 0.85rem; font-weight: 700;\">Visit Help Center <i class=\"fa-solid fa-arrow-right\" style=\"font-size: 0.7rem;\"></i></span></div></a></div><div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-3 slds-p-around_medium\"><a href=\"/s/training\" style=\"text-decoration: none; color: inherit; display: block; height: 100%;\"><div class=\"slds-card slds-p-around_large\" style=\"height: 100%; display: flex; flex-direction: column; gap: 12px; min-height: 200px;\"><i class=\"fa-solid fa-graduation-cap fa-2x\" style=\"color: var(--ts-black);\"></i><h3 class=\"slds-text-heading_small\">Training & Webinars</h3><p class=\"slds-text-color_weak\" style=\"flex: 1;\">Live sessions, on-demand courses, and best-practice videos for new and seasoned users.</p><span style=\"font-size: 0.85rem; font-weight: 700;\">See schedule <i class=\"fa-solid fa-arrow-right\" style=\"font-size: 0.7rem;\"></i></span></div></a></div><div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-3 slds-p-around_medium\"><a href=\"/s/contact\" style=\"text-decoration: none; color: inherit; display: block; height: 100%;\"><div class=\"slds-card slds-p-around_large\" style=\"height: 100%; display: flex; flex-direction: column; gap: 12px; min-height: 200px;\"><i class=\"fa-solid fa-envelope fa-2x\" style=\"color: var(--ts-black);\"></i><h3 class=\"slds-text-heading_small\">Contact us</h3><p class=\"slds-text-color_weak\" style=\"flex: 1;\">Reach a specialist for billing, licensing, partnerships, or anything else outside the chat.</p><span style=\"font-size: 0.85rem; font-weight: 700;\">Get in touch <i class=\"fa-solid fa-arrow-right\" style=\"font-size: 0.7rem;\"></i></span></div></a></div></div></div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "87b66f00-5135-4ddd-ba16-c76767012f23",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "26dced5d-9771-407c-b7f1-4766650f854f",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "63fff80d-0a1b-4aee-954e-d453adbf971e",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "Onboarding and workflow help for Teaching Strategies users.",
+        "title" : "Teaching Strategies Support"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "8bda7672-8543-4bd1-8ccd-4ca9dcefb367",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "39a5726e-0242-4be2-ab2e-59793d957447",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Home",
+  "type" : "view",
+  "viewType" : "home"
+}

@@ -96,16 +96,19 @@ export function createThread(container, { onFeedback }) {
 
     const citeHtml = citations.length
       ? `<div class="sts-citations">${citations.map(c =>
-          `<a class="sts-citation" href="${escapeHtml(c.url)}" target="_blank" rel="noopener" title="${escapeHtml(c.title)}">${c.n}</a>`
+          `<a class="sts-citation" href="${escapeHtml(c.url)}">
+            <svg width="11" height="11" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0"><path d="M7.5 1.5H10.5V4.5M10.5 1.5L5.5 6.5M5 2.5H1.5V10.5H9.5V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            ${escapeHtml(c.title)}</a>`
         ).join('')}</div>`
       : '';
 
+    const renderedBody = formatBody(text);
     wrap.innerHTML = `
       <div class="sts-avatar">${BOT_AVATAR}</div>
       <div class="sts-message__content">
-        <div class="sts-bubble">${formatBody(text)}</div>
-        ${citeHtml}
-        <div class="sts-actions">
+        <div class="sts-bubble" data-bubble><span data-typewriter></span><span class="sts-caret">&#9612;</span></div>
+        <div class="sts-citations-wrap" data-citations style="opacity:0;transform:translateY(4px);transition:opacity 250ms ease,transform 250ms ease;">${citeHtml}</div>
+        <div class="sts-actions" data-actions style="opacity:0;transform:translateY(4px);transition:opacity 250ms ease,transform 250ms ease;">
           <button class="sts-action-btn" data-act="up" aria-label="Helpful">${ICON_THUMBS_UP}</button>
           <button class="sts-action-btn" data-act="down" aria-label="Not helpful">${ICON_THUMBS_DOWN}</button>
           <button class="sts-action-btn" data-act="copy" aria-label="Copy">${ICON_COPY}</button>
@@ -146,6 +149,51 @@ export function createThread(container, { onFeedback }) {
 
     container.appendChild(wrap);
     scrollToBottom();
+    typewriter(wrap, renderedBody);
+  }
+
+  function typewriter(wrap, finalHtml) {
+    // Reveal characters at ~30ms each (smooth, ~33 cps).
+    // Use a hidden buffer with the final HTML and a visible target that grows.
+    const target = wrap.querySelector('[data-typewriter]');
+    const caret = wrap.querySelector('.sts-caret');
+    const citations = wrap.querySelector('[data-citations]');
+    const actions = wrap.querySelector('[data-actions]');
+
+    // Pull plain text out of the final HTML for the typewriter effect.
+    // We apply the final HTML at the end so formatting (bold, lists, code) renders.
+    const tmp = document.createElement('div');
+    tmp.innerHTML = finalHtml;
+    const plainText = tmp.textContent || '';
+
+    let i = 0;
+    const stepMs = 14; // ~70 chars/sec — feels like Claude's pace
+    const stepChars = 2;
+
+    function tick() {
+      if (i >= plainText.length) {
+        // Done — replace plain text with the formatted HTML, hide caret, fade in citations + actions.
+        target.innerHTML = finalHtml;
+        if (caret) caret.style.display = 'none';
+        if (citations) {
+          citations.style.opacity = '1';
+          citations.style.transform = 'translateY(0)';
+        }
+        if (actions) {
+          actions.style.opacity = '1';
+          actions.style.transform = 'translateY(0)';
+        }
+        scrollToBottom();
+        return;
+      }
+      i = Math.min(plainText.length, i + stepChars);
+      target.textContent = plainText.slice(0, i);
+      // keep scrolled to bottom while typing if user hasn't scrolled up
+      const isAtBottom = container.scrollTop + container.clientHeight >= container.scrollHeight - 40;
+      if (isAtBottom) scrollToBottom();
+      setTimeout(tick, stepMs);
+    }
+    tick();
   }
 
   function clear() { container.innerHTML = ''; }

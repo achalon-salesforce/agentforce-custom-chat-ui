@@ -18,10 +18,6 @@ export function createInput(container, { onSend, onNewConversation }) {
       <textarea class="sts-input" data-sts="textarea" rows="1" placeholder="Ask a question…" aria-label="Type a question"></textarea>
       <button class="sts-send" data-sts="send" type="button" aria-label="Send">${ICON_SEND}</button>
     </div>
-    <div class="sts-footer-actions">
-      <span></span>
-      <button class="sts-link-btn" data-sts="new" type="button">New conversation</button>
-    </div>
     <div class="sts-poweredby" aria-label="Powered by Agentforce">
       <span>Powered by</span>
       <img class="sts-poweredby__logo" src="${AGENTFORCE_LOGO_URL}" alt="Agentforce">
@@ -30,7 +26,6 @@ export function createInput(container, { onSend, onNewConversation }) {
 
   const textarea = container.querySelector('[data-sts="textarea"]');
   const sendBtn = container.querySelector('[data-sts="send"]');
-  const newBtn = container.querySelector('[data-sts="new"]');
 
   function autosize() {
     textarea.style.height = 'auto';
@@ -53,7 +48,6 @@ export function createInput(container, { onSend, onNewConversation }) {
     }
   });
   sendBtn.addEventListener('click', submit);
-  newBtn.addEventListener('click', onNewConversation);
 
   return {
     setBusy(busy) {

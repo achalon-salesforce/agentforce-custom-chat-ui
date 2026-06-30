@@ -1,0 +1,55 @@
+{
+    "description": "Teaching Strategies Demo Script (right_option + 1–0)",
+    "manipulators": [
+        {
+            "from": { "key_code": "1", "modifiers": { "mandatory": ["right_option"] } },
+            "to": [{ "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"I cant log in to SmartTeach, what do I do?\"'" }],
+            "type": "basic"
+        },
+        {
+            "from": { "key_code": "2", "modifiers": { "mandatory": ["right_option"] } },
+            "to": [{ "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"How do I reset my SmartTeach password?\"'" }],
+            "type": "basic"
+        },
+        {
+            "from": { "key_code": "3", "modifiers": { "mandatory": ["right_option"] } },
+            "to": [{ "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"What is SSO and how do I use it to sign in?\"'" }],
+            "type": "basic"
+        },
+        {
+            "from": { "key_code": "4", "modifiers": { "mandatory": ["right_option"] } },
+            "to": [{ "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"How do I finalize checkpoint ratings for my class?\"'" }],
+            "type": "basic"
+        },
+        {
+            "from": { "key_code": "5", "modifiers": { "mandatory": ["right_option"] } },
+            "to": [{ "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"What do I do when documentation items are missing preliminary levels?\"'" }],
+            "type": "basic"
+        },
+        {
+            "from": { "key_code": "6", "modifiers": { "mandatory": ["right_option"] } },
+            "to": [{ "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"How do I transfer a child to another account?\"'" }],
+            "type": "basic"
+        },
+        {
+            "from": { "key_code": "7", "modifiers": { "mandatory": ["right_option"] } },
+            "to": [{ "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"How do I approve a child record request?\"'" }],
+            "type": "basic"
+        },
+        {
+            "from": { "key_code": "8", "modifiers": { "mandatory": ["right_option"] } },
+            "to": [{ "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"How do I get my CDA hours on Quorum?\"'" }],
+            "type": "basic"
+        },
+        {
+            "from": { "key_code": "9", "modifiers": { "mandatory": ["right_option"] } },
+            "to": [{ "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"What is the difference between CEUs and state credit hours?\"'" }],
+            "type": "basic"
+        },
+        {
+            "from": { "key_code": "0", "modifiers": { "mandatory": ["right_option"] } },
+            "to": [{ "shell_command": "osascript -e 'tell application \"System Events\" to keystroke \"The app isnt loading on my iPad, what should I check?\"'" }],
+            "type": "basic"
+        }
+    ]
+}

@@ -80,6 +80,28 @@ def get_token() -> str:
 class Handler(http.server.SimpleHTTPRequestHandler):
 
     def do_GET(self):
+        if self.path == '/sts-api/token':
+            try:
+                token = get_token()
+                self._send_json(200, {'access_token': token})
+            except Exception as e:
+                self._send_json(500, {'error': str(e)})
+            return
+        if self.path.startswith('/sts-api/kav/'):
+            kav_id = self.path[len('/sts-api/kav/'):]
+            try:
+                token = get_token()
+                url = f"{CONFIG['my_domain']}/services/data/v66.0/sobjects/Knowledge__kav/{kav_id}?fields=Title,UrlName"
+                req = urllib.request.Request(url, headers={'Authorization': f'Bearer {token}', 'Accept': 'application/json'})
+                with urllib.request.urlopen(req, timeout=10) as r:
+                    self.send_response(200)
+                    self.send_header('Content-Type', 'application/json')
+                    self.send_header('Access-Control-Allow-Origin', '*')
+                    self.end_headers()
+                    self.wfile.write(r.read())
+            except Exception as e:
+                self._send_json(500, {'error': str(e)})
+            return
         if self.path.startswith(PROXY_PREFIX):
             return self._proxy('GET')
         return super().do_GET()

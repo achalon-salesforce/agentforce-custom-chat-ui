@@ -8,7 +8,6 @@ function logoUrl() {
   if (scriptEl && scriptEl.src) {
     return scriptEl.src.replace(/[^/]+$/, 'teaching-strategies-logo.jpg');
   }
-  // Fallback: relative to wherever the page is.
   return 'teaching-strategies-logo.jpg';
 }
 

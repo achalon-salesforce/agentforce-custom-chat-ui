@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCategoryGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Teaching Strategies knowledge category hierarchy</description>
+    <label>Teaching Strategies</label>
+    <active>true</active>
+    <dataCategory>
+        <label>Teaching Strategies</label>
+        <name>Teaching_Strategies</name>
+        <dataCategory>
+            <label>Login, Password and Account Access</label>
+            <name>Login_Password_Account</name>
+        </dataCategory>
+        <dataCategory>
+            <label>Teach Workflow and Lesson Planning</label>
+            <name>Teach_Workflow_Lessons</name>
+        </dataCategory>
+        <dataCategory>
+            <label>Manage Users, Children and Licenses</label>
+            <name>Manage_Users_Children</name>
+        </dataCategory>
+        <dataCategory>
+            <label>Courses, CDA and Certificates</label>
+            <name>Courses_CDA_Certificates</name>
+        </dataCategory>
+        <dataCategory>
+            <label>App Performance and Errors</label>
+            <name>App_Performance_Errors</name>
+        </dataCategory>
+    </dataCategory>
+</DataCategoryGroup>

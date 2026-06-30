@@ -1,0 +1,30 @@
+{
+  "forgotPasswordRouteId" : "4134eaf9-3b0d-418c-acd1-ea5191f9c488",
+  "isAvailableToGuests" : false,
+  "isFilteredComponentsView" : false,
+  "isProgressiveRenderingEnabled" : false,
+  "loginAppPageId" : "9ec65943-3c4a-4c0c-afbf-853312b9ceac",
+  "mainAppPageId" : "560e3935-9142-4d83-be27-379e03270d08",
+  "preferredDomain" : "none",
+  "selfRegistrationRouteId" : "2e583e24-acbf-4e77-9582-3cd5bf75a73c",
+  "trustedSitesForScript" : [ {
+    "id" : "f1a2b3c4-d5e6-4789-9012-aabbccddeeff",
+    "isActive" : true,
+    "trustedSiteName" : "Demo Studio CDN",
+    "trustedSiteUrl" : "https://demo-studio-cdn.s3.us-west-2.amazonaws.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "f1a2b3c4-d5e6-4789-9012-bbccddeeff11",
+    "isActive" : true,
+    "trustedSiteName" : "Google Fonts CSS",
+    "trustedSiteUrl" : "https://fonts.googleapis.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "f1a2b3c4-d5e6-4789-9012-ccddeeff1122",
+    "isActive" : true,
+    "trustedSiteName" : "Google Fonts Static",
+    "trustedSiteUrl" : "https://fonts.gstatic.com",
+    "type" : "trustedSitesForScripts"
+  } ],
+  "type" : "site"
+}

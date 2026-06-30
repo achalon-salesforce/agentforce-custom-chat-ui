@@ -78,7 +78,13 @@ global with sharing class SmartTeachSupportApi {
 
     private static Map<String, Object> startSession() {
         String externalKey = UserInfo.getUserId() + ':' + String.valueOf(Datetime.now().getTime());
-        SmartTeachAgentClient.StartSessionResponse r = SmartTeachAgentClient.startSession(externalKey);
+        Map<String, Object> reqBody = parseBody();
+        String currentPage = (String) reqBody.get('currentPage');
+        Map<String, String> variables = new Map<String, String>();
+        if (String.isNotBlank(currentPage)) {
+            variables.put('currentPage', currentPage);
+        }
+        SmartTeachAgentClient.StartSessionResponse r = SmartTeachAgentClient.startSession(externalKey, variables);
         return new Map<String, Object>{
             'sessionId' => r.sessionId,
             'greeting' => firstMessage(r.messages)
@@ -91,9 +97,15 @@ global with sharing class SmartTeachSupportApi {
         Map<String, Object> reqBody = parseBody();
         String text = (String) reqBody.get('message');
         if (String.isBlank(text)) throw new AppException('message is required');
+        String currentPage = (String) reqBody.get('currentPage');
+
+        Map<String, String> variables = new Map<String, String>();
+        if (String.isNotBlank(currentPage)) {
+            variables.put('currentPage', currentPage);
+        }
 
         Integer seq = nextSeq(sessionId);
-        SmartTeachAgentClient.SendMessageResponse r = SmartTeachAgentClient.sendMessage(sessionId, text, seq);
+        SmartTeachAgentClient.SendMessageResponse r = SmartTeachAgentClient.sendMessage(sessionId, text, seq, variables);
 
         String reply = firstMessage(r.messages);
         List<Object> citations = extractCitations(r.rawPayload);
@@ -118,19 +130,58 @@ global with sharing class SmartTeachSupportApi {
         if (payload == null) return out;
         Object messages = payload.get('messages');
         if (messages == null) return out;
-        Integer index = 1;
+
+        // Collect all citation URLs first, then batch-resolve titles
+        List<String> urls = new List<String>();
+        List<String> kavIds = new List<String>();
+
         for (Object m : (List<Object>) messages) {
             Map<String, Object> mm = (Map<String, Object>) m;
             Object refs = mm.get('citedReferences');
             if (refs == null) continue;
             for (Object r : (List<Object>) refs) {
                 Map<String, Object> ref = (Map<String, Object>) r;
-                out.add(new Map<String, Object>{
-                    'n' => index++,
-                    'title' => (String) ref.get('value'),
-                    'url' => (String) ref.get('value')
-                });
+                String refUrl = (String) ref.get('value');
+                if (refUrl == null) continue;
+                urls.add(refUrl);
+                // Extract ka0... record ID from the URL (last path segment)
+                String[] parts = refUrl.split('/');
+                String kavId = parts[parts.size() - 1];
+                kavIds.add(kavId.length() == 18 || kavId.length() == 15 ? kavId : null);
             }
+        }
+
+        // Batch-query titles + UrlName for any valid KAV IDs
+        Map<String, String> idToTitle = new Map<String, String>();
+        Map<String, String> idToUrlName = new Map<String, String>();
+        List<String> validIds = new List<String>();
+        for (String id : kavIds) {
+            if (id != null) validIds.add(id);
+        }
+        if (!validIds.isEmpty()) {
+            for (Knowledge__kav kav : [
+                SELECT Id, Title, UrlName FROM Knowledge__kav
+                WHERE Id IN :validIds AND PublishStatus = 'Online'
+                WITH USER_MODE
+            ]) {
+                idToTitle.put(kav.Id, kav.Title);
+                idToUrlName.put(kav.Id, kav.UrlName);
+            }
+        }
+
+        Integer index = 1;
+        for (Integer i = 0; i < urls.size(); i++) {
+            String kavId = kavIds[i];
+            String title = kavId != null ? idToTitle.get(kavId) : null;
+            String urlName = kavId != null ? idToUrlName.get(kavId) : null;
+            if (title == null) title = 'Knowledge Article';
+            // Build site-relative URL so it navigates within Experience Cloud
+            String articleUrl = urlName != null ? '/s/article/' + urlName : urls[i];
+            out.add(new Map<String, Object>{
+                'n'     => index++,
+                'title' => title,
+                'url'   => articleUrl
+            });
         }
         return out;
     }

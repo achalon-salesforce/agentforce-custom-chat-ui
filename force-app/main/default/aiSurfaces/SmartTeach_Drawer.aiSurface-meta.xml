@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AiSurface xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>SmartTeach Support Drawer</masterLabel>
+    <description>Custom HTML/CSS/JS chat drawer embedded in the Teaching Strategies Experience Cloud site. Renders text and structured response formats like video_card.</description>
+    <surfaceType>Custom</surfaceType>
+    <responseFormats>
+        <enabled>true</enabled>
+        <responseFormat>SmartTeach_Video_Card</responseFormat>
+    </responseFormats>
+    <instructions>
+        <instruction>You are running on a custom support drawer. The drawer renders plain text by default. When you reference a help-center video, emit the SmartTeach_Video_Card response format instead of pasting the URL into text.</instruction>
+        <sortOrder>1</sortOrder>
+    </instructions>
+</AiSurface>

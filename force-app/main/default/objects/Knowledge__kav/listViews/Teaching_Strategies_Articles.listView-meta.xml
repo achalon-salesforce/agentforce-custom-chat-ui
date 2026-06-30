@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Teaching_Strategies_Articles</fullName>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>PublishStatus</field>
+        <operation>equals</operation>
+        <value>Online</value>
+    </filters>
+    <label>Teaching Strategies Articles</label>
+    <columns>Title</columns>
+    <columns>Summary</columns>
+    <columns>PublishStatus</columns>
+    <columns>LastPublishedDate</columns>
+    <columns>ArticleTotalViewCount</columns>
+    <columns>VersionNumber</columns>
+    <sharedTo>
+        <allInternalUsers>false</allInternalUsers>
+    </sharedTo>
+</ListView>

@@ -27,7 +27,7 @@ export default class SmartTeachSupport extends LightningElement {
 
         const s = document.createElement('script');
         s.id = SCRIPT_ID;
-        s.src = BUNDLE + '/smartteach-support.bundle.js';
+        s.src = BUNDLE + '/smartteach-support.bundle.js?v=' + Date.now();
         s.async = false;
         s.onload = () => {
             // eslint-disable-next-line no-console

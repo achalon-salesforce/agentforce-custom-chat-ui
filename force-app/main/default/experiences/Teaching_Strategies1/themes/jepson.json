@@ -1,0 +1,571 @@
+{
+  "activeBrandingSetId": "70ddd38d-4683-41c6-9f6b-5e474989d3d5",
+  "customCSS": ":root{--ts-black:#1A1A1A;--ts-blue:#1F8AC9;--ts-orange:#F26A2D;--ts-yellow:#FFC845;--ts-green:#2EB87E;--ts-purple:#7C5CC4;--ts-gray-50:#F8F8F8;--ts-gray-100:#F1F2F4;--ts-gray-200:#E5E7EB;--ts-gray-500:#6B7280;}@keyframes fadeInUp{0%{opacity:0;transform:translateY(20px);}100%{opacity:1;transform:translateY(0);}}@keyframes scaleIn{0%{opacity:0;transform:scale(0.96);}100%{opacity:1;transform:scale(1);}}h1,.slds-text-heading_large{font-weight:800;letter-spacing:-0.02em;line-height:1.1;}h2,.slds-text-heading_medium{font-weight:800;letter-spacing:-0.01em;line-height:1.2;}h3,.slds-text-heading_small{font-weight:700;line-height:1.3;}.slds-card{transition:transform 200ms ease,box-shadow 200ms ease!important;}.slds-card:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(0,0,0,0.08);}.slds-button{animation:scaleIn 0.4s ease-out both;transition:box-shadow 0.2s ease,transform 0.2s ease;}.slds-button:hover{box-shadow:0 4px 12px rgba(0,0,0,0.18);transform:translateY(-2px);}.forceCommunityThemeHeroStarter h1{font-size:54px!important;}.forceCommunityThemeHeroStarter .heroSubtitle{font-size:18px!important;max-width:520px!important;}.forceCommunityThemeHeroStarter .heroCaption{font-weight:700!important;letter-spacing:0.2em!important;text-transform:uppercase!important;font-size:12px!important;}.forceCommunityThemeHeroStarter .ctaButton{font-weight:700!important;padding:14px 28px!important;font-size:14px!important;}.forceCommunityHtmlBlock{animation:fadeInUp 0.6s ease-out backwards;}.forceCommunityThemeHeaderCompact{border-bottom:1px solid var(--ts-gray-200)!important;}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}",
+  "developerName": "jepson",
+  "id": "656544a7-03be-4f34-ac9e-9ed9be430544",
+  "label": "Jepson",
+  "layouts": {
+    "Home": "f4292d7a-1ca4-41b9-8f03-2fb239543253",
+    "Inner": "43111754-6eec-4967-b8af-066e5b9d4a7d",
+    "Login": "cc86960d-01a3-45e2-a8cd-92a3a82c3c36",
+    "ServiceNotAvailable": "48662d21-34e9-405f-9afe-212a631eaf9e"
+  },
+  "type": "theme",
+  "views": [
+    {
+      "componentAttributes": {},
+      "componentName": "salesforceIdentity:loginBody2",
+      "id": "cc86960d-01a3-45e2-a8cd-92a3a82c3c36",
+      "label": "Login",
+      "regions": [
+        {
+          "id": "25f3ca29-a6e7-4740-bf46-6f6882a9efa5",
+          "regionName": "header",
+          "type": "region"
+        },
+        {
+          "id": "ce8b0118-748c-4f8c-881b-a9565178916d",
+          "regionName": "content",
+          "type": "region"
+        },
+        {
+          "id": "2989736c-7f99-41b5-b599-43bc9ad6bd80",
+          "regionName": "footer",
+          "type": "region"
+        }
+      ],
+      "type": "view"
+    },
+    {
+      "componentAttributes": {
+        "fixedPageWidth": 1440,
+        "headerBgColor": "rgba(255, 255, 255, 0.8)",
+        "isHeaderPinned": false,
+        "isHeroUnderHeader": false,
+        "isPageWidthFixed": true,
+        "showHeader": true,
+        "showHero": false
+      },
+      "componentName": "siteforce:themeLayoutStarter",
+      "id": "43111754-6eec-4967-b8af-066e5b9d4a7d",
+      "label": "Default",
+      "regions": [
+        {
+          "components": [
+            {
+              "componentAttributes": {
+                "background": "background: #FFFFFF",
+                "backgroundOverlayColor": "rgba(0, 0, 0, 0.3)",
+                "borderBottomColor": "rgba(0, 0, 0, 0.5)",
+                "centerAlignLogo": false,
+                "collapseNavMenu": false,
+                "containHeader": true,
+                "containHeaderWidth": 1440,
+                "dropdownBackgroundColor": "#FFFFFF",
+                "dropdownBackgroundHoverColor": "",
+                "dropdownBorderColor": "#F0F0F0",
+                "dropdownTextColor": "",
+                "dropdownTextHoverColor": "",
+                "headerHeight": 16,
+                "linkActiveBorderColor": "",
+                "linkColor": "rgba(0, 0, 0, 0.8)",
+                "linkHoverColor": "rgba(0, 0, 0, 0.7)",
+                "linkTextShadowColor": "rgba(255, 255, 255, 0)",
+                "logoWidth": 150,
+                "searchStyle": "expanded",
+                "showAppLauncher": false,
+                "showNavMenuOnLeft": true,
+                "showNotifications": true,
+                "showProfileMenu": true,
+                "showSearch": true
+              },
+              "componentName": "forceCommunity:themeHeaderCompact",
+              "id": "c1aae68a-cb1b-4fde-9ec8-86f2830a7ab3",
+              "regions": [
+                {
+                  "components": [
+                    {
+                      "componentAttributes": {
+                        "buttonBackgroundColor": "",
+                        "buttonBackgroundHoverColor": "",
+                        "buttonBorderColor": "rgba(0, 0, 0, 0)",
+                        "buttonBorderRadius": 15,
+                        "buttonText": "Log in",
+                        "buttonTextColor": "",
+                        "buttonTextHoverColor": "",
+                        "customizableUserProfileMenuEditor": "Default_User_Profile_Menu7",
+                        "menuStyleSettings": "{\"selectedMenuStyleSetting\":\"iconOnly\",\"selectedIconSetting\":\"userAvatar\",\"includeCompanyName\":false,\"selectedTextOrientationSetting\":\"right\"}"
+                      },
+                      "componentName": "forceCommunity:customizableUserProfileMenu",
+                      "id": "7144003d-6fce-4d10-8445-bb52a47ddaac",
+                      "renditionMap": {},
+                      "type": "component"
+                    }
+                  ],
+                  "id": "d643037c-0e60-4731-bd2c-d90ff8fab526",
+                  "regionName": "themeHeaderProfileMenu",
+                  "type": "region"
+                },
+                {
+                  "components": [
+                    {
+                      "componentAttributes": {
+                        "backgroundColor": "#FFFFFF",
+                        "borderColor": "rgba(0, 0, 0, 0.8)",
+                        "borderRadius": 20,
+                        "borderStyle": "outline",
+                        "buttonColor": "",
+                        "buttonHoverColor": "",
+                        "crossObjectTypeaheadApiNames": "",
+                        "iconColor": "rgba(0, 0, 0, 0.8)",
+                        "placeholderText": "Search...",
+                        "placeholderTextColor": "rgba(0, 0, 0, 0.6)",
+                        "showInputFocusOutline": true,
+                        "showSearchButton": false,
+                        "textColor": "rgba(0, 0, 0, 0.8)",
+                        "typeaheadResultMax": 5,
+                        "useTypeahead": true
+                      },
+                      "componentName": "forceCommunity:themeSearch",
+                      "id": "e8950734-aa8c-4d68-81bb-1e6d67ea26da",
+                      "renditionMap": {},
+                      "type": "component"
+                    }
+                  ],
+                  "id": "3b733ec5-ec78-4473-be73-4aafaeb3bc6b",
+                  "regionName": "search",
+                  "type": "region"
+                },
+                {
+                  "components": [
+                    {
+                      "componentAttributes": {
+                        "navAlignment": "left",
+                        "navItemThreshold": 4,
+                        "navigationMenuEditorRefresh": ""
+                      },
+                      "componentName": "forceCommunity:themeNav",
+                      "id": "d630fb23-7fdd-4e1a-9f25-30dd04d96d6a",
+                      "renditionMap": {},
+                      "type": "component"
+                    }
+                  ],
+                  "id": "cd586383-f244-4af1-91f1-90a1cb021032",
+                  "regionName": "nav",
+                  "type": "region"
+                },
+                {
+                  "components": [
+                    {
+                      "componentAttributes": {
+                        "cartCountType": "TotalProductCount"
+                      },
+                      "componentName": "b2b_buyer_builder:cartBadge",
+                      "id": "4c9e7a38-f3c8-4adf-ac45-972f97a5be31",
+                      "renditionMap": {},
+                      "type": "component"
+                    }
+                  ],
+                  "id": "642771ef-687a-4aeb-9010-a1e184708ff2",
+                  "regionName": "cartIcon",
+                  "type": "region"
+                }
+              ],
+              "renditionMap": {},
+              "type": "component"
+            }
+          ],
+          "id": "a4f44285-bfba-477a-a5d2-440c16594499",
+          "regionName": "themeHeader",
+          "type": "region"
+        },
+        {
+          "components": [
+            {
+              "componentAttributes": {
+                "bgImage": "background: #FFFFFF url(/sfsites/assets/themes/jepson-background.jpg) top center /cover",
+                "bgOverlayColor": "rgba(255, 255, 255, 0.20)",
+                "captionText": "Our Mission",
+                "captionTextColor": "rgba(0, 0, 0, 0.8)",
+                "captionTextShadowColor": "rgba(0, 0, 0, 0)",
+                "contentAlignment": "right",
+                "contentWidth": 45,
+                "ctaBtnOneBgColor": "",
+                "ctaBtnOneBgHoverColor": "",
+                "ctaBtnOneBorderColor": "rgba(10, 50, 198, 0)",
+                "ctaBtnOneOpenNewTab": false,
+                "ctaBtnOneText": "Our Projects",
+                "ctaBtnOneTextColor": "",
+                "ctaBtnOneTextHoverColor": "",
+                "ctaBtnOneUrl": "",
+                "ctaBtnRadius": 25,
+                "ctaBtnTwoBgColor": "rgba(255, 255, 255, 0)",
+                "ctaBtnTwoBgHoverColor": "rgba(255, 255, 255, 0.9)",
+                "ctaBtnTwoBorderColor": "rgba(0, 0, 0, 0.8)",
+                "ctaBtnTwoOpenNewTab": false,
+                "ctaBtnTwoText": "Contact Us",
+                "ctaBtnTwoTextColor": "rgba(0, 0, 0, 0.8)",
+                "ctaBtnTwoTextHoverColor": "rgba(0, 0, 0, 0.8)",
+                "ctaBtnTwoUrl": "",
+                "ctaShowBtnOne": true,
+                "ctaShowBtnTwo": true,
+                "fixedHeroWidth": true,
+                "heroHeight": 162,
+                "heroWidth": 1440,
+                "showCaption": true,
+                "showSubtitle": true,
+                "showTitle": true,
+                "subtitleText": "We specialize in the construction of unique and exclusive properties.  We deliver outstanding quality and design for leading architects and private clients around the world.",
+                "subtitleTextColor": "rgba(0, 0, 0, 0.8)",
+                "subtitleTextShadowColor": "rgba(0, 0, 0, 0)",
+                "titleText": "Your Dream Home",
+                "titleTextColor": "rgba(0, 0, 0, 0.8)",
+                "titleTextShadowColor": "rgba(0, 0, 0, 0)",
+                "type": "callToAction"
+              },
+              "componentName": "forceCommunity:themeHeroStarter",
+              "id": "33d50db4-6dde-41f2-83d6-4a6b5b95aacc",
+              "regions": [
+                {
+                  "components": [
+                    {
+                      "componentAttributes": {
+                        "backgroundColor": "#FFFFFF",
+                        "borderColor": "rgba(0, 0, 0, 0)",
+                        "borderRadius": 25,
+                        "borderStyle": "outline",
+                        "buttonColor": "",
+                        "buttonHoverColor": "",
+                        "crossObjectTypeaheadApiNames": "",
+                        "iconColor": "#FFFFFF",
+                        "placeholderText": "Ask a question...",
+                        "placeholderTextColor": "rgba(0, 0, 0, 0.6)",
+                        "publicDropdownBackgroundColor": "#FFFFFF",
+                        "publicDropdownBackgroundHoverColor": "",
+                        "publicDropdownBorderColor": "#F0F0F0",
+                        "publicDropdownTextColor": "",
+                        "publicDropdownTextHoverColor": "",
+                        "showInputFocusOutline": true,
+                        "showSearchButton": true,
+                        "textColor": "rgba(0, 0, 0, 0.8)",
+                        "typeaheadResultMax": 6,
+                        "useTypeahead": true
+                      },
+                      "componentName": "forceCommunity:themeSearchHero",
+                      "id": "e41f4080-da12-4db0-9fe3-3f3402380650",
+                      "renditionMap": {},
+                      "type": "component"
+                    }
+                  ],
+                  "id": "90c9e35a-78c6-47ed-a502-2691eaf8d450",
+                  "regionName": "search",
+                  "type": "region"
+                }
+              ],
+              "renditionMap": {},
+              "type": "component"
+            }
+          ],
+          "id": "47571ffb-1e2d-4fcd-80dc-43be9f8226b8",
+          "regionName": "themeHero",
+          "type": "region"
+        },
+        {
+          "id": "44a662b7-aabd-4a80-bf08-0e61edb340ba",
+          "regionName": "themeFooter",
+          "type": "region"
+        }
+      ],
+      "type": "view"
+    },
+    {
+      "componentAttributes": {
+        "fixedPageWidth": 1440,
+        "headerBgColor": "rgba(255, 255, 255, 0.8)",
+        "isHeaderPinned": false,
+        "isHeroUnderHeader": false,
+        "isPageWidthFixed": true,
+        "showHeader": true,
+        "showHero": true
+      },
+      "componentName": "siteforce:themeLayoutStarter",
+      "id": "f4292d7a-1ca4-41b9-8f03-2fb239543253",
+      "label": "Home",
+      "regions": [
+        {
+          "components": [
+            {
+              "componentAttributes": {
+                "background": "background: #FFFFFF",
+                "backgroundOverlayColor": "rgba(0, 0, 0, 0.3)",
+                "borderBottomColor": "rgba(0, 0, 0, 0)",
+                "centerAlignLogo": false,
+                "collapseNavMenu": false,
+                "containHeader": true,
+                "containHeaderWidth": 1440,
+                "dropdownBackgroundColor": "#FFFFFF",
+                "dropdownBackgroundHoverColor": "",
+                "dropdownBorderColor": "#F0F0F0",
+                "dropdownTextColor": "",
+                "dropdownTextHoverColor": "",
+                "headerHeight": 16,
+                "linkActiveBorderColor": "",
+                "linkColor": "rgba(0, 0, 0, 0.8)",
+                "linkHoverColor": "rgba(0, 0, 0, 0.7)",
+                "linkTextShadowColor": "rgba(255, 255, 255, 0)",
+                "logoWidth": 150,
+                "searchStyle": "expanded",
+                "showAppLauncher": false,
+                "showNavMenuOnLeft": true,
+                "showNotifications": true,
+                "showProfileMenu": true,
+                "showSearch": true
+              },
+              "componentName": "forceCommunity:themeHeaderCompact",
+              "id": "17c6d984-e3aa-4044-a32a-4e9a8ba6c1f1",
+              "regions": [
+                {
+                  "components": [
+                    {
+                      "componentAttributes": {
+                        "buttonBackgroundColor": "",
+                        "buttonBackgroundHoverColor": "",
+                        "buttonBorderColor": "rgba(0, 0, 0, 0)",
+                        "buttonBorderRadius": 15,
+                        "buttonText": "Log in",
+                        "buttonTextColor": "",
+                        "buttonTextHoverColor": "",
+                        "customizableUserProfileMenuEditor": "Default_User_Profile_Menu7",
+                        "menuStyleSettings": "{\"selectedMenuStyleSetting\":\"iconOnly\",\"selectedIconSetting\":\"userAvatar\",\"includeCompanyName\":false,\"selectedTextOrientationSetting\":\"right\"}"
+                      },
+                      "componentName": "forceCommunity:customizableUserProfileMenu",
+                      "id": "e83391ee-e223-48cf-9946-b6783ca5d92d",
+                      "renditionMap": {},
+                      "type": "component"
+                    }
+                  ],
+                  "id": "b18b165d-01a7-44dc-bdbd-ee56cf580988",
+                  "regionName": "themeHeaderProfileMenu",
+                  "type": "region"
+                },
+                {
+                  "components": [
+                    {
+                      "componentAttributes": {
+                        "backgroundColor": "#FFFFFF",
+                        "borderColor": "rgba(0, 0, 0, 0.8)",
+                        "borderRadius": 20,
+                        "borderStyle": "outline",
+                        "buttonColor": "",
+                        "buttonHoverColor": "",
+                        "crossObjectTypeaheadApiNames": "",
+                        "iconColor": "rgba(0, 0, 0, 0.8)",
+                        "placeholderText": "Search...",
+                        "placeholderTextColor": "rgba(0, 0, 0, 0.6)",
+                        "showInputFocusOutline": true,
+                        "showSearchButton": false,
+                        "textColor": "rgba(0, 0, 0, 0.8)",
+                        "typeaheadResultMax": 5,
+                        "useTypeahead": true
+                      },
+                      "componentName": "forceCommunity:themeSearch",
+                      "id": "146ae58f-7716-45d5-b14e-a9a9637f9501",
+                      "renditionMap": {},
+                      "type": "component"
+                    }
+                  ],
+                  "id": "4c0eeaa3-5cde-4682-8bb5-241a96f8dd3f",
+                  "regionName": "search",
+                  "type": "region"
+                },
+                {
+                  "components": [
+                    {
+                      "componentAttributes": {
+                        "navAlignment": "left",
+                        "navItemThreshold": 4,
+                        "navigationMenuEditorRefresh": ""
+                      },
+                      "componentName": "forceCommunity:themeNav",
+                      "id": "21463f90-25c7-4a4a-9883-26b1ca9df91c",
+                      "renditionMap": {},
+                      "type": "component"
+                    }
+                  ],
+                  "id": "4d8a1db7-bf05-447d-bcca-ee25a2d9fe4b",
+                  "regionName": "nav",
+                  "type": "region"
+                },
+                {
+                  "components": [
+                    {
+                      "componentAttributes": {
+                        "cartCountType": "TotalProductCount"
+                      },
+                      "componentName": "b2b_buyer_builder:cartBadge",
+                      "id": "0580c688-b44f-4969-90b8-32660344a5cd",
+                      "renditionMap": {},
+                      "type": "component"
+                    }
+                  ],
+                  "id": "ec534c23-6a49-4ff8-9246-cbeb89560298",
+                  "regionName": "cartIcon",
+                  "type": "region"
+                }
+              ],
+              "renditionMap": {},
+              "type": "component"
+            }
+          ],
+          "id": "3f5c8168-c37a-4c84-8eea-773fea0970f8",
+          "regionName": "themeHeader",
+          "type": "region"
+        },
+        {
+          "components": [
+            {
+              "componentAttributes": {
+                "bgImage": "background: #FFFFFF url(/sfsites/c/file-asset/TS_Hero_v2) center center /cover",
+                "bgOverlayColor": "rgba(255, 255, 255, 0.10)",
+                "captionText": "Customer Support",
+                "captionTextColor": "#1A1A1A",
+                "captionTextShadowColor": "rgba(255, 255, 255, 0.6)",
+                "contentAlignment": "left",
+                "contentWidth": 50,
+                "ctaBtnOneBgColor": "#1A1A1A",
+                "ctaBtnOneBgHoverColor": "#000000",
+                "ctaBtnOneBorderColor": "rgba(0, 0, 0, 0)",
+                "ctaBtnOneOpenNewTab": false,
+                "ctaBtnOneText": "Browse help topics",
+                "ctaBtnOneTextColor": "#FFFFFF",
+                "ctaBtnOneTextHoverColor": "#FFFFFF",
+                "ctaBtnOneUrl": "/s#popular-topics",
+                "ctaBtnRadius": 6,
+                "ctaBtnTwoBgColor": "rgba(255, 255, 255, 0)",
+                "ctaBtnTwoBgHoverColor": "rgba(26, 26, 26, 1)",
+                "ctaBtnTwoBorderColor": "#1A1A1A",
+                "ctaBtnTwoOpenNewTab": false,
+                "ctaBtnTwoText": "Visit the Help Center",
+                "ctaBtnTwoTextColor": "#1A1A1A",
+                "ctaBtnTwoTextHoverColor": "#FFFFFF",
+                "ctaBtnTwoUrl": "/s/help",
+                "ctaShowBtnOne": true,
+                "ctaShowBtnTwo": true,
+                "fixedHeroWidth": true,
+                "heroHeight": 300,
+                "heroWidth": 1440,
+                "showCaption": true,
+                "showSubtitle": true,
+                "showTitle": true,
+                "subtitleText": "Ask the Teaching Strategies assistant any onboarding or workflow question \u2014 it knows our help docs, video library, and product workflows by heart.",
+                "subtitleTextColor": "#1A1A1A",
+                "subtitleTextShadowColor": "rgba(255, 255, 255, 0.6)",
+                "titleText": "Get help, instantly.",
+                "titleTextColor": "#1A1A1A",
+                "titleTextShadowColor": "rgba(255, 255, 255, 0.7)",
+                "type": "callToAction"
+              },
+              "componentName": "forceCommunity:themeHeroStarter",
+              "id": "8e046189-a6f6-4110-b4b0-84df54996083",
+              "regions": [
+                {
+                  "components": [
+                    {
+                      "componentAttributes": {
+                        "backgroundColor": "#FFFFFF",
+                        "borderColor": "rgba(0, 0, 0, 0)",
+                        "borderRadius": 25,
+                        "borderStyle": "outline",
+                        "buttonColor": "",
+                        "buttonHoverColor": "",
+                        "crossObjectTypeaheadApiNames": "",
+                        "iconColor": "#FFFFFF",
+                        "placeholderText": "Ask a question...",
+                        "placeholderTextColor": "rgba(0, 0, 0, 0.6)",
+                        "publicDropdownBackgroundColor": "#FFFFFF",
+                        "publicDropdownBackgroundHoverColor": "",
+                        "publicDropdownBorderColor": "#F0F0F0",
+                        "publicDropdownTextColor": "",
+                        "publicDropdownTextHoverColor": "",
+                        "showInputFocusOutline": true,
+                        "showSearchButton": true,
+                        "textColor": "rgba(0, 0, 0, 0.8)",
+                        "typeaheadResultMax": 6,
+                        "useTypeahead": true
+                      },
+                      "componentName": "forceCommunity:themeSearchHero",
+                      "id": "ecfa1f79-c7eb-4b31-9990-a1ea8353038e",
+                      "renditionMap": {},
+                      "type": "component"
+                    }
+                  ],
+                  "id": "d3a66f7b-d41d-4911-bc7d-291ef79d3936",
+                  "regionName": "search",
+                  "type": "region"
+                }
+              ],
+              "renditionMap": {},
+              "type": "component"
+            }
+          ],
+          "id": "1a192daa-4d46-43d3-b64a-23b0794528bf",
+          "regionName": "themeHero",
+          "type": "region"
+        },
+        {
+          "components": [
+            {
+              "componentAttributes": {
+                "richTextValue": "<div style=\"background:#1A1A1A;\"><div style=\"max-width:1200px;margin:0 auto;padding:0 1rem;\"><div style=\"padding: 3rem 2rem 1rem;\"><div class=\"slds-grid slds-wrap slds-gutters\" style=\"max-width: 1200px; margin: 0 auto;\"><div class=\"slds-col slds-size_1-of-1 slds-medium-size_4-of-12 slds-p-around_medium\"><div class=\"slds-m-bottom_medium\"><i class=\"fa-solid fa-graduation-cap fa-2x\" style=\"color: var(--ts-yellow);\"></i></div><p style=\"color: rgba(255,255,255,0.8); font-size: 0.9rem; line-height: 1.6;\">Empowering teachers and administrators to deliver world-class early-childhood education.</p><div class=\"slds-m-top_medium\" style=\"display: flex; gap: 8px; flex-wrap: wrap;\"><span style=\"display: inline-flex; align-items: center; background: rgba(255,255,255,0.1); padding: 4px 12px; border-radius: 15px; font-size: 0.75rem; color: rgba(255,255,255,0.9);\"><i class=\"fa-solid fa-shield-halved\" style=\"color: var(--ts-blue); margin-right: 4px;\"></i> SOC 2</span><span style=\"display: inline-flex; align-items: center; background: rgba(255,255,255,0.1); padding: 4px 12px; border-radius: 15px; font-size: 0.75rem; color: rgba(255,255,255,0.9);\"><i class=\"fa-solid fa-certificate\" style=\"color: var(--ts-green); margin-right: 4px;\"></i> FERPA</span></div></div><div class=\"slds-col slds-size_1-of-2 slds-medium-size_3-of-12 slds-p-around_medium\"><h4 style=\"color: #FFFFFF; font-weight: 700; margin-bottom: 1rem; font-size: 0.85rem; letter-spacing: 0.18em; text-transform: uppercase;\">Support</h4><ul style=\"list-style: none; padding: 0;\"><li style=\"margin-bottom: 8px;\"><a href=\"/s/help\" style=\"color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem;\"><i class=\"fa-solid fa-book-open fa-fw\" style=\"margin-right: 8px; color: var(--ts-yellow);\"></i>Help Center</a></li><li style=\"margin-bottom: 8px;\"><a href=\"/s/training\" style=\"color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem;\"><i class=\"fa-solid fa-graduation-cap fa-fw\" style=\"margin-right: 8px; color: var(--ts-yellow);\"></i>Training</a></li><li style=\"margin-bottom: 8px;\"><a href=\"/s/contact\" style=\"color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem;\"><i class=\"fa-solid fa-envelope fa-fw\" style=\"margin-right: 8px; color: var(--ts-yellow);\"></i>Contact us</a></li><li style=\"margin-bottom: 8px;\"><a href=\"/s/status\" style=\"color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem;\"><i class=\"fa-solid fa-signal fa-fw\" style=\"margin-right: 8px; color: var(--ts-yellow);\"></i>System status</a></li></ul></div><div class=\"slds-col slds-size_1-of-2 slds-medium-size_3-of-12 slds-p-around_medium\"><h4 style=\"color: #FFFFFF; font-weight: 700; margin-bottom: 1rem; font-size: 0.85rem; letter-spacing: 0.18em; text-transform: uppercase;\">Products</h4><ul style=\"list-style: none; padding: 0;\"><li style=\"margin-bottom: 8px;\"><a href=\"https://teachingstrategies.com/solutions/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem;\">Solutions</a></li><li style=\"margin-bottom: 8px;\"><a href=\"https://teachingstrategies.com/the-creative-curriculum/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem;\">The Creative Curriculum</a></li><li style=\"margin-bottom: 8px;\"><a href=\"https://teachingstrategies.com/gold/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem;\">GOLD Assessment</a></li><li style=\"margin-bottom: 8px;\"><a href=\"https://teachingstrategies.com/professional-development/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem;\">Professional Development</a></li></ul></div><div class=\"slds-col slds-size_1-of-1 slds-medium-size_2-of-12 slds-p-around_medium\"><h4 style=\"color: #FFFFFF; font-weight: 700; margin-bottom: 1rem; font-size: 0.85rem; letter-spacing: 0.18em; text-transform: uppercase;\">Connect</h4><div style=\"display: flex; gap: 12px;\"><a href=\"https://www.linkedin.com/company/teaching-strategies-llc\" target=\"_blank\" rel=\"noopener\" style=\"color: rgba(255,255,255,0.8); text-decoration: none; font-size: 1.25rem;\"><i class=\"fa-brands fa-linkedin\"></i></a><a href=\"https://twitter.com/teachstrategies\" target=\"_blank\" rel=\"noopener\" style=\"color: rgba(255,255,255,0.8); text-decoration: none; font-size: 1.25rem;\"><i class=\"fa-brands fa-x-twitter\"></i></a><a href=\"https://www.facebook.com/TeachingStrategies\" target=\"_blank\" rel=\"noopener\" style=\"color: rgba(255,255,255,0.8); text-decoration: none; font-size: 1.25rem;\"><i class=\"fa-brands fa-facebook\"></i></a><a href=\"https://www.youtube.com/teachingstrategiesinc\" target=\"_blank\" rel=\"noopener\" style=\"color: rgba(255,255,255,0.8); text-decoration: none; font-size: 1.25rem;\"><i class=\"fa-brands fa-youtube\"></i></a></div></div></div></div></div></div>"
+              },
+              "componentName": "forceCommunity:htmlBlock",
+              "id": "8762f600-b786-41ac-9840-1dd64e790d77",
+              "renditionMap": {},
+              "type": "component"
+            },
+            {
+              "componentAttributes": {
+                "richTextValue": "<div style=\"background:#0E0E0E;\"><div style=\"max-width:1200px;margin:0 auto;padding:0 1rem;\"><div class=\"slds-text-align_center\" style=\"padding: 1.5rem 2rem;\"><p style=\"color: rgba(255,255,255,0.6); font-size: 0.85rem;\">&copy; 2026 Teaching Strategies, LLC. All rights reserved. Powered by Salesforce Experience Cloud. | <a href=\"https://teachingstrategies.com/privacy/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgba(255,255,255,0.7); text-decoration: none;\">Privacy</a> | <a href=\"https://teachingstrategies.com/terms/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgba(255,255,255,0.7); text-decoration: none;\">Terms</a> | <a href=\"https://teachingstrategies.com/accessibility/\" target=\"_blank\" rel=\"noopener\" style=\"color: rgba(255,255,255,0.7); text-decoration: none;\">Accessibility</a></p></div></div></div>"
+              },
+              "componentName": "forceCommunity:htmlBlock",
+              "id": "22b64dba-d262-44f7-9bfc-d4f4de1935fb",
+              "renditionMap": {},
+              "type": "component"
+            }
+          ],
+          "id": "590f5ec9-85b7-47f2-9928-29b542e93f69",
+          "regionName": "themeFooter",
+          "type": "region"
+        }
+      ],
+      "type": "view"
+    },
+    {
+      "componentAttributes": {
+        "fixedPageWidth": 1440,
+        "headerBgColor": "rgba(0, 0, 0, 0)",
+        "isHeaderPinned": false,
+        "isHeroUnderHeader": false,
+        "isPageWidthFixed": true,
+        "showHeader": true,
+        "showHero": true
+      },
+      "componentName": "siteforce:themeLayoutStarter",
+      "id": "48662d21-34e9-405f-9afe-212a631eaf9e",
+      "label": "ServiceNotAvailable",
+      "regions": [
+        {
+          "id": "46cb40f1-e234-4920-b7c9-894894fd87ce",
+          "regionName": "themeHeader",
+          "type": "region"
+        },
+        {
+          "id": "862eeed9-93ac-40d3-9476-f9f36eff4547",
+          "regionName": "themeFooter",
+          "type": "region"
+        }
+      ],
+      "type": "view"
+    }
+  ]
+}
